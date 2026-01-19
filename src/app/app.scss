@@ -1,0 +1,28 @@
+.transition {
+  transition: all 0.3s ease;
+}
+
+.hover-shadow:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+.navbar {
+  backdrop-filter: blur(10px);
+  background-color: rgba(33, 37, 41, 0.95) !important;
+}
+
+.card-img-top {
+  background-color: #f8f9fa;
+  border-radius: 1rem 1rem 0 0;
+}
+
+.offcanvas {
+  width: 400px !important;
+}
+
+@media (max-width: 576px) {
+  .offcanvas {
+    width: 100% !important;
+  }
+}
